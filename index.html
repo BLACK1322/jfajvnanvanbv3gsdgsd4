@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Крипто арбитраж | Доход на разнице курсов</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+    body { background: linear-gradient(135deg,#f4f7ff,#eef2ff); color: #1a1a1a; line-height: 1.6; }
+
+    .container { max-width: 900px; margin: auto; padding: 70px 20px; text-align: center; }
+
+    header { animation: fadeInDown 1s ease; }
+    header h1 { font-size: 44px; font-weight: 700; color: #2e6ef7; margin-bottom: 15px; }
+    header p { font-size: 19px; color: #555; margin-bottom: 35px; }
+
+    .btn-main { 
+        background: linear-gradient(135deg,#2e6ef7,#1b4ed0);
+        color: #fff; 
+        padding: 18px 50px; 
+        font-size: 20px; 
+        border-radius: 14px; 
+        text-decoration: none; 
+        transition: 0.3s; 
+        display: inline-block; 
+        box-shadow: 0 10px 25px rgba(46,110,247,0.25);
+    }
+    .btn-main:hover { transform: translateY(-4px); box-shadow: 0 15px 35px rgba(46,110,247,0.35); }
+
+    .exchanges { margin: 60px 0; animation: fadeIn 1.2s ease; display: flex; justify-content: center; flex-wrap: wrap; gap: 28px; }
+    .exchanges img { width: 95px; transition: 0.3s; filter: grayscale(30%); }
+    .exchanges img:hover { transform: scale(1.12); filter: grayscale(0%); }
+
+    footer { text-align: center; padding: 40px 20px; color: #777; font-size: 14px; }
+
+    @keyframes fadeInDown {
+        0% { opacity: 0; transform: translateY(-40px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+        header h1 { font-size: 34px; }
+        .exchanges img { width: 75px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Зарабатывай на разнице курсов криптовалют</h1>
+        <p>Подключись к нашему Telegram-боту и получай сигналы для заработка между крупнейшими биржами.</p>
+        <a href="https://black1322.github.io/arbitfsavsavsaj/" class="btn-main">Запустить бота</a>
+    </header>
+
+    <section class="exchanges">
+        <img src="https://cryptologos.cc/logos/binance-coin-bnb-logo.png?v=024" alt="Binance">
+        <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png?v=040" alt="Ethereum">
+        <img src="https://cryptologos.cc/logos/tether-usdt-logo.png?v=040" alt="USDT">
+        <img src="https://cryptologos.cc/logos/solana-sol-logo.png?v=040" alt="Solana">
+        <img src="https://cryptologos.cc/logos/htx-token-ht-logo.png?v=040" alt="Huobi">
+        <img src="https://cryptologos.cc/logos/usd-coin-usdc-logo.png?v=040" alt="USDC">
+    </section>
+
+</div>
+
+<footer>
+    © 2026 Все права защищены.
+</footer>
+
+</body>
+</html>
